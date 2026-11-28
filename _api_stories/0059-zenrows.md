@@ -1,7 +1,7 @@
 ---
-title: 'Introducing Zenrows MCP: The Universal Connector for AI Web Scraping'
-link: https://www.zenrows.com/blog/zenrows-mcp-server
-published: '2026-03-30'
+title: 7 Best MCP Servers for Web Scraping in 2026
+link: https://www.zenrows.com/blog/best-scraping-mcp-servers
+published: '2026-04-14'
 provider: zenrows
 repo: https://github.com/api-evangelist/zenrows
 domain: www.zenrows.com
